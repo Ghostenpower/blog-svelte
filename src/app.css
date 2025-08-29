@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@theme {
+  --color-dark-bg: #1a202c;
+  --color-dark-text: #f7fafc;
+  --color-light-bg: #f7fafc;
+  --color-light-text: #1a202c;
+}
+
+:root {
+  background-color: var(--color-light-bg);
+  color: var(--color-light-text);
+}
+
+:root.dark {
+  background-color: var(--color-dark-bg);
+  color: var(--color-dark-text);
+}
+
+
